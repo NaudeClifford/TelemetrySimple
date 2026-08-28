@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj": {}
+    "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj": {}
   },
   "projects": {
-    "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj": {
+    "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+        "projectUniqueName": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
         "projectName": "TelemetrySimple",
-        "projectPath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+        "projectPath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
         "packagesPath": "C:\\Users\\emeris\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\obj\\",
+        "outputPath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

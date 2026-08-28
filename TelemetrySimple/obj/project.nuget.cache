@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xyNFA/yJ1X4=",
+  "dgSpecHash": "DzZbK7V3sK4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+  "projectFilePath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\emeris\\.nuget\\packages\\harfbuzzsharp\\8.3.1.1\\harfbuzzsharp.8.3.1.1.nupkg.sha512",
     "C:\\Users\\emeris\\.nuget\\packages\\harfbuzzsharp.nativeassets.macos\\8.3.1.1\\harfbuzzsharp.nativeassets.macos.8.3.1.1.nupkg.sha512",
@@ -24,9 +24,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "Package 'OpenTK 3.3.1' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0-windows7.0'. This package may not be fully compatible with your project.",
-      "projectPath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+      "projectPath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+      "filePath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
       "libraryId": "OpenTK",
       "targetGraphs": [
         "net10.0-windows"
@@ -36,9 +36,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "Package 'OpenTK.GLWpfControl 3.3.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0-windows7.0'. This package may not be fully compatible with your project.",
-      "projectPath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+      "projectPath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+      "filePath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
       "libraryId": "OpenTK.GLWpfControl",
       "targetGraphs": [
         "net10.0-windows"
@@ -48,9 +48,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "Package 'SkiaSharp.Views.WPF 3.119.0' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net10.0-windows7.0'. This package may not be fully compatible with your project.",
-      "projectPath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+      "projectPath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\emeris\\Documents\\TelemetrySimple\\TelemetrySimple.csproj",
+      "filePath": "C:\\Users\\emeris\\Documents\\GitHub\\TelemetrySimple\\TelemetrySimple\\TelemetrySimple.csproj",
       "libraryId": "SkiaSharp.Views.WPF",
       "targetGraphs": [
         "net10.0-windows"
